@@ -1,0 +1,11 @@
+# Root ignore for monorepo
+node_modules/
+.env
+
+# Client
+/client/node_modules/
+/client/dist/
+
+# Server
+/server/node_modules/
+/server/.env
